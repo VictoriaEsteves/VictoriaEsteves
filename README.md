@@ -8,7 +8,6 @@
 
 # 📊 GitHub Stats:
 <div>
- <br>
  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VictoriaEsteves&theme=nightowl&hide_border=true"><br/>
 </div>
 
